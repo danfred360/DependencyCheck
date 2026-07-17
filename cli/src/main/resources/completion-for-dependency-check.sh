@@ -34,6 +34,8 @@ _odc_completions()
             --disableCocoapodsAnalyzer
             --disableCarthageAnalyzer
             --disableComposer
+            --cyclonedxExcludeTransitive
+            --disableCycloneDx
             --disableDart
             --disableFileName
             --disableGolangDep

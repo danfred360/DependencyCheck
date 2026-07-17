@@ -525,6 +525,9 @@ public final class CliParser {
                 .addOption(newOption(ARGUMENT.DISABLE_PIPFILE, "Disable the Pipfile Analyzer."))
                 .addOption(newOption(ARGUMENT.DISABLE_COMPOSER, "Disable the PHP Composer Analyzer."))
                 .addOption(newOption(ARGUMENT.COMPOSER_LOCK_SKIP_DEV, "Configures the PHP Composer Analyzer to skip packages-dev"))
+                .addOption(newOption(ARGUMENT.DISABLE_CYCLONEDX, "Disable the CycloneDX SBOM Analyzer."))
+                .addOption(newOption(ARGUMENT.CYCLONEDX_EXCLUDE_TRANSITIVE, "Configures the CycloneDX SBOM Analyzer to only "
+                        + "analyze the direct dependencies of the SBOM's root component, per the SBOM's dependency graph."))
                 .addOption(newOption(ARGUMENT.DISABLE_CPAN, "Disable the Perl CPAN file Analyzer."))
                 .addOption(newOption(ARGUMENT.DISABLE_POETRY, "Disable the Poetry Analyzer."))
                 .addOption(newOption(ARGUMENT.DISABLE_GOLANG_MOD, "Disable the Golang Mod Analyzer."))
@@ -1333,6 +1336,15 @@ public final class CliParser {
          * Whether the PHP Composer Analyzer skips dev packages.
          */
         public static final String COMPOSER_LOCK_SKIP_DEV = "composerSkipDev";
+        /**
+         * Disables the CycloneDX SBOM Analyzer.
+         */
+        public static final String DISABLE_CYCLONEDX = "disableCycloneDx";
+        /**
+         * Whether the CycloneDX SBOM Analyzer excludes transitive
+         * dependencies.
+         */
+        public static final String CYCLONEDX_EXCLUDE_TRANSITIVE = "cyclonedxExcludeTransitive";
         /**
          * Disables the Perl CPAN File Analyzer.
          */

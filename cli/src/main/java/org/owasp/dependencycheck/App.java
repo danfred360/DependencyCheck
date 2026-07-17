@@ -611,6 +611,10 @@ public class App {
                 !cli.isDisabled(CliParser.ARGUMENT.DISABLE_COMPOSER, Settings.KEYS.ANALYZER_COMPOSER_LOCK_ENABLED));
         settings.setBooleanIfNotNull(Settings.KEYS.ANALYZER_COMPOSER_LOCK_SKIP_DEV,
                 cli.hasOption(CliParser.ARGUMENT.COMPOSER_LOCK_SKIP_DEV));
+        settings.setBoolean(Settings.KEYS.ANALYZER_CYCLONEDX_ENABLED,
+                !cli.isDisabled(CliParser.ARGUMENT.DISABLE_CYCLONEDX, Settings.KEYS.ANALYZER_CYCLONEDX_ENABLED));
+        settings.setBooleanIfNotNull(Settings.KEYS.ANALYZER_CYCLONEDX_EXCLUDE_TRANSITIVE,
+                cli.hasOption(CliParser.ARGUMENT.CYCLONEDX_EXCLUDE_TRANSITIVE));
         settings.setBoolean(Settings.KEYS.ANALYZER_CPANFILE_ENABLED,
                 !cli.isDisabled(CliParser.ARGUMENT.DISABLE_CPAN, Settings.KEYS.ANALYZER_CPANFILE_ENABLED));
         settings.setBoolean(Settings.KEYS.ANALYZER_GOLANG_DEP_ENABLED,

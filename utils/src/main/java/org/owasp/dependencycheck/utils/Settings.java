@@ -503,6 +503,17 @@ public final class Settings {
          */
         public static final String ANALYZER_COMPOSER_LOCK_SKIP_DEV = "analyzer.composer.lock.skipdev";
         /**
+         * The properties key for whether the CycloneDX SBOM analyzer is
+         * enabled.
+         */
+        public static final String ANALYZER_CYCLONEDX_ENABLED = "analyzer.cyclonedx.enabled";
+        /**
+         * The properties key for whether the CycloneDX SBOM analyzer should
+         * exclude transitive dependencies and only analyze the direct
+         * dependencies of the SBOM's root component.
+         */
+        public static final String ANALYZER_CYCLONEDX_EXCLUDE_TRANSITIVE = "analyzer.cyclonedx.exclude.transitive";
+        /**
          * The properties key for whether the Perl CPAN file file analyzer is
          * enabled.
          */

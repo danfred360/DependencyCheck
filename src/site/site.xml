@@ -134,6 +134,7 @@ Copyright (c) 2013 Jeremy Long. All Rights Reserved.
                     <item name="Carthage" href="./analyzers/carthage.html"/>
                     <item name="Composer Lock" href="./analyzers/composer-lock.html"/>
                     <item name="CPAN File" href="./analyzers/cpanfile.html"/>
+                    <item name="CycloneDX SBOM" href="./analyzers/cyclonedx.html"/>
                     <item name="Dart" href="./analyzers/dart.html"/>
                     <item name="Golang mod" href="./analyzers/golang-mod.html"/>
                     <item name="Golang dep" href="./analyzers/golang-dep.html"/>
